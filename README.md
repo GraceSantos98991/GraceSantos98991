@@ -1,16 +1,13 @@
-## Hi there 👋
+# Greetings, I'm GraceSantos98991 🙌
 
-<!--
-**GraceSantos98991/GraceSantos98991** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer who is into kernel hacking and home labs
 
-Here are some ideas to get you started:
+**Curious about:** testing and side projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Quick intro:** Frontend engineer · Go & Docker.
+
+**Languages:** Learning Ukrainian
+
+**Toolbox:** Swift & iOS, Python & PyTorch, TypeScript & Node.js, Python & Flask, Bash, Python & Django
+
+**Off-screen:** Enjoys swimming and rock climbing. Always up for a good book recommendation.
